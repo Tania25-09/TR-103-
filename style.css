@@ -1,0 +1,73 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #263248;
+    line-height: 1.6;
+}
+
+header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+main h2 {
+    margin-bottom: 10px;
+}
+
+.months {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.month {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.month h3 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.month a {
+    display: block;
+    color: #3156a3;
+    text-decoration: none;
+    padding: 9px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.month a:hover {
+    color: #172554;
+    padding-left: 6px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
