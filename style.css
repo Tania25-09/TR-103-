@@ -27,18 +27,71 @@
 }
 
 /* Day cards */
-.day-card {
-    background: linear-gradient(135deg, #F5F2FF, #E7E9FF);
-    border-radius: 14px;
-    padding: 16px;
-    text-decoration: none;
-    color: #35345F;
-    transition: all 0.2s ease;
+
+/* Diary section */
+.diary-section {
+    padding: 55px 0;
 }
 
-.day-card:hover {
-    background: linear-gradient(135deg, #DFD8FF, #D3DCFF);
-    transform: translateY(-3px);
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #202A44;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* Proper diary grid */
+.diary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+}
+
+/* Individual day cards */
+.diary-grid .day-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 0;
+    min-height: 75px;
+    padding: 18px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #E9E4FF, #D8D8FF, #C8D5FF);
+    color: #35345F;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    border: 1px solid rgba(255,255,255,0.8);
+    box-shadow: 0 5px 15px rgba(60,50,130,0.06);
+    transition: all 0.25s ease;
+}
+
+.diary-grid .day-card:hover {
+    transform: translateY(-5px);
+    background: linear-gradient(135deg, #DCD3FF, #C9D2FF);
+    box-shadow: 0 10px 22px rgba(60,50,130,0.15);
+}
+
+@media (max-width: 850px) {
+    .diary-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .diary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
 }
 
 
