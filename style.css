@@ -156,3 +156,42 @@ body {
         padding: 20px;
     }
 }
+
+.diary-section {
+    padding: 50px 0;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin: 10px 0;
+    color: #202A44;
+}
+
+.section-heading p {
+    color: #64748b;
+}
+
+.diary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.day-card {
+    background: linear-gradient(135deg, #E9E4FF, #D8D8FF, #C8D5FF);
+    padding: 25px;
+    border-radius: 16px;
+    text-decoration: none;
+    color: #35345F;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.day-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(60, 50, 130, 0.15);
+}
