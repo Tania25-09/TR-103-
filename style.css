@@ -1,73 +1,42 @@
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* Gradient cards */
+.diary-card {
+    background: linear-gradient(135deg, #E9E4FF, #D8D8FF, #C8D5FF);
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f6fb;
-    color: #263248;
-    line-height: 1.6;
+.certificate-card {
+    background: linear-gradient(135deg, #FCE4F0, #F5D1E6, #EBC7F5);
 }
 
-header {
-    background: #172554;
-    color: white;
-    text-align: center;
-    padding: 55px 20px;
+.report-card {
+    background: linear-gradient(135deg, #DDF7EF, #C5EEE4, #B8E4E7);
 }
 
-header h1 {
-    font-size: 36px;
-    margin-bottom: 8px;
+/* Card design */
+.gradient-card {
+    border: 1px solid rgba(255,255,255,0.65);
+    border-radius: 22px;
+    padding: 28px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 8px 24px rgba(40, 50, 90, 0.06);
 }
 
-main {
-    max-width: 1000px;
-    margin: 45px auto;
-    padding: 20px;
+.gradient-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(40, 50, 90, 0.12);
 }
 
-main h2 {
-    margin-bottom: 10px;
-}
-
-.months {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 25px;
-    margin-top: 30px;
-}
-
-.month {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
-}
-
-.month h3 {
-    color: #172554;
-    margin-bottom: 15px;
-}
-
-.month a {
-    display: block;
-    color: #3156a3;
+/* Day cards */
+.day-card {
+    background: linear-gradient(135deg, #F5F2FF, #E7E9FF);
+    border-radius: 14px;
+    padding: 16px;
     text-decoration: none;
-    padding: 9px 0;
-    border-bottom: 1px solid #eee;
+    color: #35345F;
+    transition: all 0.2s ease;
 }
 
-.month a:hover {
-    color: #172554;
-    padding-left: 6px;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #64748b;
+.day-card:hover {
+    background: linear-gradient(135deg, #DFD8FF, #D3DCFF);
+    transform: translateY(-3px);
 }
