@@ -1,7 +1,7 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,131 +9,400 @@
     <title>My Learning Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
 </head>
 
 <body>
 
-<header class="hero">
+<!-- ================= HERO SECTION ================= -->
+
+<header class="hero" id="home">
+
     <nav class="navbar">
-        <a href="#" class="logo">
+
+        <a href="#home" class="logo">
             <span class="logo-icon">✦</span>
             MY JOURNEY
         </a>
+
+        <div class="nav-links">
+            <a href="#diary">Daily Diary</a>
+            <a href="#documents">Documents</a>
+            <a href="#about">About</a>
+        </div>
+
         <span class="year">2026</span>
+
     </nav>
 
     <div class="hero-content">
-        <span class="eyebrow">MY PERSONAL LEARNING PORTFOLIO</span>
-        <h1>Every Day is a New<br>Learning Experience.</h1>
+
+        <span class="eyebrow">
+            MY PERSONAL LEARNING PORTFOLIO
+        </span>
+
+        <h1>
+            Every Day is a New<br>
+            Learning Experience.
+        </h1>
+
         <p>
             Documenting my daily progress, achievements
             and professional growth.
         </p>
-        <a href="#diary" class="hero-button">Explore My Journey ↗</a>
+
+        <a href="#diary" class="hero-button">
+            Explore My Journey ↗
+        </a>
+
     </div>
+
+    <div class="hero-decoration"></div>
+
 </header>
 
-<main class="container" id="diary">
-    <section class="diary-section">
-    <div class="section-heading">
-        <span class="eyebrow">MY DAILY PROGRESS</span>
-        <h2>My Daily Diary</h2>
-        <p>Explore my 20 days of learning and experiences.</p>
+
+<main class="container">
+
+
+<!-- ================= PORTFOLIO STATISTICS ================= -->
+
+<section class="stats-section">
+
+    <div class="stat-card stat-diary">
+        <div class="stat-icon">📖</div>
+        <h2>20</h2>
+        <p>Daily Entries</p>
     </div>
 
-   
-<div class="diary-grid">
-
-    <a href="Day%201.pdf" target="_blank" class="day-card">
-        Day 01 <span>↗</span>
-    </a>
-
-    <a href="Day%202.pdf" target="_blank" class="day-card">
-        Day 02 <span>↗</span>
-    </a>
-
-    <a href="Day%203.pdf" target="_blank" class="day-card">
-        Day 03 <span>↗</span>
-    </a>
-
-    <a href="DAY%204.pdf" target="_blank" class="day-card">
-        Day 04 <span>↗</span>
-    </a>
-
-    <a href="DAY%205.pdf" target="_blank" class="day-card">
-        Day 05 <span>↗</span>
-    </a>
-
-    <a href="DAY%206.pdf" target="_blank" class="day-card">
-        Day 06 <span>↗</span>
-    </a>
-
-    <a href="DAY%207.pdf" target="_blank" class="day-card">
-        Day 07 <span>↗</span>
-    </a>
-
-    <a href="DAY%208.pdf" target="_blank" class="day-card">
-        Day 08 <span>↗</span>
-    </a>
-
-    <a href="DAY%209.pdf" target="_blank" class="day-card">
-        Day 09 <span>↗</span>
-    </a>
-
-    <a href="day%2010.pdf" target="_blank" class="day-card">
-        Day 10 <span>↗</span>
-    </a>
-
-    <a href="DAY%2011.pdf" target="_blank" class="day-card">
-        Day 11 <span>↗</span>
-    </a>
-
-    <a href="DAY%2012.pdf" target="_blank" class="day-card">
-        Day 12 <span>↗</span>
-    </a>
-
-    <a href="DAY%2013.pdf" target="_blank" class="day-card">
-        Day 13 <span>↗</span>
-    </a>
-
-    <a href="DAY%2014.pdf" target="_blank" class="day-card">
-        Day 14 <span>↗</span>
-    </a>
-
-    <a href="DAY%2015.pdf" target="_blank" class="day-card">
-        Day 15 <span>↗</span>
-    </a>
-
-    
-<a href="Day%2016%20.pdf" target="_blank" class="day-card">
-    Day 16 <span>↗</span>
-</a>
-
-<a href="Day%2017%20.pdf" target="_blank" class="day-card">
-    Day 17 <span>↗</span>
-</a>
-
-<a href="Day%2018%20.pdf" target="_blank" class="day-card">
-    Day 18 <span>↗</span>
-</a>
-
-<a href="Day%2019%20.pdf" target="_blank" class="day-card">
-    Day 19 <span>↗</span>
-</a>
-
-<a href="Day%2020%20.pdf" target="_blank" class="day-card">
-    Day 20 <span>↗</span>
-</a>
-
-
-</div>
-
-       
-
+    <div class="stat-card stat-certificate">
+        <div class="stat-icon">🏆</div>
+        <h2>01</h2>
+        <p>Certificate</p>
     </div>
+
+    <div class="stat-card stat-report">
+        <div class="stat-icon">📘</div>
+        <h2>01</h2>
+        <p>Internship Report</p>
+    </div>
+
 </section>
+
+
+<!-- ================= DAILY DIARY SECTION ================= -->
+
+<section class="diary-section" id="diary">
+
+    <div class="section-heading">
+
+        <span class="eyebrow">
+            MY DAILY PROGRESS
+        </span>
+
+        <h2>My Daily Diary</h2>
+
+        <p>
+            Explore my 20 days of learning, experiences
+            and professional development.
+        </p>
+
+    </div>
+
+
+    <div class="diary-grid">
+
+        <a href="Day%201.pdf" target="_blank" class="day-card">
+            <span class="day-number">01</span>
+            <span class="day-title">Day 01</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="Day%202.pdf" target="_blank" class="day-card">
+            <span class="day-number">02</span>
+            <span class="day-title">Day 02</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="Day%203.pdf" target="_blank" class="day-card">
+            <span class="day-number">03</span>
+            <span class="day-title">Day 03</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%204.pdf" target="_blank" class="day-card">
+            <span class="day-number">04</span>
+            <span class="day-title">Day 04</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%205.pdf" target="_blank" class="day-card">
+            <span class="day-number">05</span>
+            <span class="day-title">Day 05</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%206.pdf" target="_blank" class="day-card">
+            <span class="day-number">06</span>
+            <span class="day-title">Day 06</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%207.pdf" target="_blank" class="day-card">
+            <span class="day-number">07</span>
+            <span class="day-title">Day 07</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%208.pdf" target="_blank" class="day-card">
+            <span class="day-number">08</span>
+            <span class="day-title">Day 08</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%209.pdf" target="_blank" class="day-card">
+            <span class="day-number">09</span>
+            <span class="day-title">Day 09</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="day%2010.pdf" target="_blank" class="day-card">
+            <span class="day-number">10</span>
+            <span class="day-title">Day 10</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%2011.pdf" target="_blank" class="day-card">
+            <span class="day-number">11</span>
+            <span class="day-title">Day 11</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%2012.pdf" target="_blank" class="day-card">
+            <span class="day-number">12</span>
+            <span class="day-title">Day 12</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%2013.pdf" target="_blank" class="day-card">
+            <span class="day-number">13</span>
+            <span class="day-title">Day 13</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%2014.pdf" target="_blank" class="day-card">
+            <span class="day-number">14</span>
+            <span class="day-title">Day 14</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="DAY%2015.pdf" target="_blank" class="day-card">
+            <span class="day-number">15</span>
+            <span class="day-title">Day 15</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="Day%2016%20.pdf" target="_blank" class="day-card">
+            <span class="day-number">16</span>
+            <span class="day-title">Day 16</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="Day%2017%20.pdf" target="_blank" class="day-card">
+            <span class="day-number">17</span>
+            <span class="day-title">Day 17</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="Day%2018%20.pdf" target="_blank" class="day-card">
+            <span class="day-number">18</span>
+            <span class="day-title">Day 18</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="Day%2019%20.pdf" target="_blank" class="day-card">
+            <span class="day-number">19</span>
+            <span class="day-title">Day 19</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+        <a href="Day%2020%20.pdf" target="_blank" class="day-card">
+            <span class="day-number">20</span>
+            <span class="day-title">Day 20</span>
+            <span class="day-arrow">↗</span>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CERTIFICATE AND REPORT ================= -->
+
+<section class="documents-section" id="documents">
+
+    <div class="section-heading">
+
+        <span class="eyebrow">
+            MY ACHIEVEMENTS
+        </span>
+
+        <h2>Certificates & Reports</h2>
+
+        <p>
+            Explore my achievements and detailed internship documentation.
+        </p>
+
+    </div>
+
+
+    <div class="documents-grid">
+
+
+        <!-- CERTIFICATE CARD -->
+
+        <div class="document-card certificate-card">
+
+            <div class="document-icon">
+                🏆
+            </div>
+
+            <span class="document-label">
+                MY ACHIEVEMENT
+            </span>
+
+            <h3>Internship Certificate</h3>
+
+            <p>
+                Official certificate recognizing my internship
+                participation and successful completion.
+            </p>
+
+            <div class="document-actions">
+
+                <a href="Certificate.pdf"
+                   target="_blank"
+                   class="document-button">
+                    View Certificate ↗
+                </a>
+
+                <a href="Certificate.pdf"
+                   download
+                   class="download-link">
+                    Download ↓
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- INTERNSHIP REPORT CARD -->
+
+        <div class="document-card report-card">
+
+            <div class="document-icon">
+                📘
+            </div>
+
+            <span class="document-label">
+                MY DOCUMENTATION
+            </span>
+
+            <h3>Internship Report</h3>
+
+            <p>
+                Complete documentation of my internship,
+                daily activities, learning experiences and achievements.
+            </p>
+
+            <div class="document-actions">
+
+                <a href="Internship-Report.pdf"
+                   target="_blank"
+                   class="document-button">
+                    View Report ↗
+                </a>
+
+                <a href="Internship-Report.pdf"
+                   download
+                   class="download-link">
+                    Download ↓
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="about-section" id="about">
+
+    <div class="about-content">
+
+        <span class="eyebrow">
+            MY LEARNING JOURNEY
+        </span>
+
+        <h2>Learning Today, Growing Tomorrow.</h2>
+
+        <p>
+            This portfolio represents my daily learning journey,
+            practical experiences, accomplishments and professional
+            development. It brings together my diary entries,
+            certificate and internship report in one place.
+        </p>
+
+    </div>
+
+    <div class="about-decoration">
+        ✦
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <h3>✦ MY JOURNEY</h3>
+
+        <p>
+            Every day brings a new opportunity to learn and grow.
+        </p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#diary">Daily Diary</a>
+            <a href="#documents">Documents</a>
+        </div>
+
+        <div class="footer-line"></div>
+
+        <span>
+            © 2026 My Learning Portfolio | All Rights Reserved
+        </span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
