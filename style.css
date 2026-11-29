@@ -248,3 +248,202 @@ body {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(60, 50, 130, 0.15);
 }
+
+
+/* =================================
+   CERTIFICATE AND REPORT SECTION
+================================= */
+
+.documents-section {
+    padding: 65px 0;
+}
+
+.documents-section .section-heading {
+    margin-bottom: 35px;
+}
+
+.documents-section .section-heading h2 {
+    font-size: 34px;
+    margin: 12px 0;
+    color: #202A44;
+}
+
+.documents-section .section-heading p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* Documents layout */
+
+.documents-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Main document cards */
+
+.document-card {
+    padding: 32px;
+    border-radius: 22px;
+    border: 1px solid rgba(255,255,255,0.8);
+    box-shadow: 0 10px 30px rgba(45,45,100,0.07);
+    transition: all 0.3s ease;
+}
+
+.document-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 35px rgba(45,45,100,0.13);
+}
+
+/* Card gradients */
+
+.certificate-card {
+    background: linear-gradient(
+        135deg,
+        #FCE4F0,
+        #F5D1E6,
+        #EBC7F5
+    );
+}
+
+.report-card {
+    background: linear-gradient(
+        135deg,
+        #DDF7EF,
+        #C5EEE4,
+        #B8E4E7
+    );
+}
+
+/* Document icons */
+
+.document-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    background: rgba(255,255,255,0.55);
+    margin-bottom: 22px;
+}
+
+/* Labels */
+
+.document-label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #66516F;
+}
+
+/* Card headings */
+
+.document-card h3 {
+    font-size: 24px;
+    color: #292746;
+    margin: 12px 0;
+}
+
+/* Card descriptions */
+
+.document-card p {
+    color: #5D5A73;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 55px;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+.document-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.document-button {
+    display: inline-block;
+    background: rgba(255,255,255,0.8);
+    color: #35345F;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 12px 18px;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+}
+
+.document-button:hover {
+    background: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.download-link {
+    color: #514E77;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.download-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive layout */
+
+@media (max-width: 650px) {
+    .documents-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .document-card {
+        padding: 24px;
+    }
+
+    .documents-section .section-heading h2 {
+        font-size: 28px;
+    }
+}
+
+/* Professional Footer */
+
+.footer {
+    background: linear-gradient(
+        120deg,
+        #172554,
+        #3730A3,
+        #6555C0
+    );
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #D8D8F5;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.footer-line {
+    height: 1px;
+    background: rgba(255,255,255,0.2);
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.footer span {
+    color: #C9C8E8;
+    font-size: 12px;
+}
